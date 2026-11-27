@@ -30,3 +30,14 @@ names.forEach(name => {
     console.log(Welcome ${name});
 });
 
+
+// B. map()
+
+// Question 1: Find the square of each number.
+
+let number  = [2, 4, 6, 8, 10];
+
+let result = numbers.map(num => num ** 2);
+
+console.log(result);
+
