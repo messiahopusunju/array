@@ -121,3 +121,12 @@
 
 // console.log(result);
 
+// G. some()
+
+// Question 1: Check whether at least one number is even.
+
+// let numbers = [3, 5, 7, 9, 12];
+
+// let result = numbers.some(num => num % 2 === 0);
+
+// console.log(result);
