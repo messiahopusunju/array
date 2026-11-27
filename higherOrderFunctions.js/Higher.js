@@ -16,28 +16,35 @@
 //A. forEach
 //  1. Given an array of numbers [10,20,30,40,50], use forEach to print each number multiplied by 2
 
-let numbers = [10, 20, 30, 40, 50];
+// let numbers = [10, 20, 30, 40, 50];
 
-numbers.forEach(num => {
-    console.log(num * 2);
-});
+// numbers.forEach(num => {
+//     console.log(num * 2);
+// });
 
 //  2 Print Welcome alongside each name
 
-let names = ["John", "Peter", "Mary", "James"];
+// let names = ["John", "Peter", "Mary", "James"];
 
-names.forEach(name => {
-    console.log(Welcome ${name});
-});
+// names.forEach(name => {
+//     console.log(Welcome ${name});
+// });
 
 
 // B. map()
 
 // Question 1: Find the square of each number.
 
-let number  = [2, 4, 6, 8, 10];
+// let number  = [2, 4, 6, 8, 10];
 
-let result = numbers.map(num => num ** 2);
+// let result = numbers.map(num => num ** 2);
 
 console.log(result);
 
+// Question 2: Increase each price by 10%.
+
+let prices = [1000, 2000, 3000, 4000];
+
+let result = prices.map(price => price * 1.1);
+
+console.log(result);
