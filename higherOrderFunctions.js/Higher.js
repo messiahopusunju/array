@@ -39,12 +39,22 @@
 
 // let result = numbers.map(num => num ** 2);
 
-console.log(result);
+// console.log(result);
 
-// Question 2: Increase each price by 10%.
+// // Question 2: Increase each price by 10%.
 
-let prices = [1000, 2000, 3000, 4000];
+// let prices = [1000, 2000, 3000, 4000];
 
-let result = prices.map(price => price * 1.1);
+// let result = prices.map(price => price * 1.1);
 
-console.log(result);
+// console.log(result);
+
+// C. filter()
+
+// // Question 1: Return numbers divisible by 5.
+
+// let numbers = [12, 15, 20, 25, 30, 35, 40];
+
+// let result = numbers.filter(num => num % 5 === 0);
+
+// console.log(result);
