@@ -84,3 +84,13 @@
 // let result = numbers.reduce((acc, num) => acc * num, 1);
 
 // console.log(result);
+
+// E. find()
+
+// Question 1: Find the first number greater than 15.
+
+// let numbers = [4, 8, 12, 16, 20, 25];
+
+// let result = numbers.find(num => num > 15);
+
+// console.log(result);
