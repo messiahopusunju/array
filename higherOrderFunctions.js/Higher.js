@@ -1,0 +1,26 @@
+// // // Understanding HOF's
+
+// // //types of HOF's
+// // 1. forEach() It executes a function once for every array element in an array
+// 2. map() Creates a mew array by transforming every element in an existing array
+// 3. filter()Creates a new array containing only elements that satisfy a specified condition
+// 4. reduce()combines all array elements into a single accumulated value
+// 5. find() returns the first element that satisfies a specific condition 
+// 6. findIndex()returns the index of the first element that satisfies a specified condition
+// 7. some() checks wheather at least one element satisfies a specified condition. Returns true or false
+// 8. every() Checks weather all elements satisfies a aspecified condition. Returns true or false
+// 9. sort()Arranges array elements in a specified order
+// 10. flatMap()Transforms each element, and flattens the resulting arrays into a single arrray.
+
+//Examples of each
+//A. forEach
+//  1. Given an array of numbers [10,20,30,40,50], use forEach to print each number multiplied by 2
+
+let numbers = [10, 20, 30, 40, 50];
+
+numbers.forEach(num => {
+    console.log(num * 2);
+});
+
+
+

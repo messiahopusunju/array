@@ -28,3 +28,4 @@ function unlucky1(nums) {
 
   return false;
 }
+
