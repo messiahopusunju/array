@@ -76,3 +76,11 @@
 // let result = numbers.reduce((acc, num) => acc + num, 0);
 
 // console.log(result);
+
+// Question 2: Calculate the product of all numbers.
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let result = numbers.reduce((acc, num) => acc * num, 1);
+
+// console.log(result);
