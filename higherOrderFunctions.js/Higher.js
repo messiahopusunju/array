@@ -66,3 +66,13 @@
 // let result = numbers.filter(num => num > 20);
 
 // console.log(result);
+
+// D. reduce()
+
+// Question 1: Calculate the sum of all numbers.
+
+// let numbers = [10, 20, 30, 40, 50];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0);
+
+// console.log(result);
