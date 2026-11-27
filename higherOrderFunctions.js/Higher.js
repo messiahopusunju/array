@@ -112,3 +112,12 @@
 // let result = numbers.findIndex(num => num > 20);
 
 // console.log(result);
+
+// Question 2: Find the position of the first even number.
+
+// let numbers = [5, 9, 13, 18, 22, 27];
+
+// let result = numbers.findIndex(num => num % 2 === 0);
+
+// console.log(result);
+
