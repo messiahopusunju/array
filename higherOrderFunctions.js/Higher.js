@@ -186,3 +186,11 @@
 // let result = numbers.flatMap(num => [num, num ** 2]);
 
 // console.log(result);
+
+// Question 2: Multiply each number by 2 and 3.
+
+// let numbers = [2, 4, 6];
+
+// let result = numbers.flatMap(num => [num * 2, num * 3]);
+
+// console.log(result);
