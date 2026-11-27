@@ -22,5 +22,11 @@ numbers.forEach(num => {
     console.log(num * 2);
 });
 
+//  2 Print Welcome alongside each name
 
+let names = ["John", "Peter", "Mary", "James"];
+
+names.forEach(name => {
+    console.log(Welcome ${name});
+});
 
