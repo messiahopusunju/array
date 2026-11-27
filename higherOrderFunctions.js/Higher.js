@@ -157,3 +157,14 @@
 // let result = numbers.every(num => num % 6 === 0);
 
 // console.log(result);
+
+
+// I. sort()
+
+// Question 1: Arrange numbers in ascending order.
+
+// let numbers = [45, 12, 89, 23, 5, 67];
+
+// let result = numbers.sort((a, b) => a - b);
+
+// console.log(result);
