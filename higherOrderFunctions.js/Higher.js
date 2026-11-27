@@ -168,3 +168,11 @@
 // let result = numbers.sort((a, b) => a - b);
 
 // console.log(result);
+
+// Question 2: Arrange numbers in descending order.
+
+// let numbers = [10, 50, 20, 80, 30, 60];
+
+// let result = numbers.sort((a, b) => b - a);
+
+// console.log(result);
