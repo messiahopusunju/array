@@ -102,3 +102,13 @@
 // let result = numbers.find(num => num % 2 === 0 && num % 3 === 0);
 
 // console.log(result);
+
+// F. findIndex()
+
+// Question 1: Find the position of the first number greater than 20.
+
+// let numbers = [10, 15, 20, 25, 30];
+
+// let result = numbers.findIndex(num => num > 20);
+
+// console.log(result);
