@@ -58,3 +58,11 @@
 // let result = numbers.filter(num => num % 5 === 0);
 
 // console.log(result);
+
+// Question 2: Return numbers greater than 20.
+
+// let numbers = [5, 12, 18, 23, 30, 45, 50];
+
+// let result = numbers.filter(num => num > 20);
+
+// console.log(result);
