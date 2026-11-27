@@ -149,3 +149,11 @@
 
 // console.log(result);
 
+
+// Question 2: Check whether all numbers are divisible by 6.
+
+// let numbers = [12, 18, 24, 30, 35];
+
+// let result = numbers.every(num => num % 6 === 0);
+
+// console.log(result);
