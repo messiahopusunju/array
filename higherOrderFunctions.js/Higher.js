@@ -94,3 +94,11 @@
 // let result = numbers.find(num => num > 15);
 
 // console.log(result);
+
+// Question 2: Find the first number divisible by both 2 and 3.
+
+// let numbers = [3, 7, 11, 14, 19, 22];
+
+// let result = numbers.find(num => num % 2 === 0 && num % 3 === 0);
+
+// console.log(result);
