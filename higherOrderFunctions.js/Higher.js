@@ -176,3 +176,13 @@
 // let result = numbers.sort((a, b) => b - a);
 
 // console.log(result);
+
+// J. flatMap()
+
+// Question 1: Return each number alongside its square.
+
+// let numbers = [1, 2, 3, 4];
+
+// let result = numbers.flatMap(num => [num, num ** 2]);
+
+// console.log(result);
