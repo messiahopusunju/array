@@ -224,3 +224,13 @@
 // });
 
 // console.log(result);
+
+// Question 3: Numerical
+
+// Given [100, 200, 300, 400], print each number divided by 10.
+
+// Answer:
+
+// let numbers = [100, 200, 300, 400];
+
+// numbers.forEach(num => console.log(num / 10));
