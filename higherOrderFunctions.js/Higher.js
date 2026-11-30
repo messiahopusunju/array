@@ -376,3 +376,14 @@
 // let result = prices.map(price => price * 1.15);
 
 // console.log(result);
+
+// Question 5: Numerical
+// Given [10, 20, 30, 40, 50], divide every number by 2.
+
+// Answer
+
+// let numbers = [10, 20, 30, 40, 50];
+
+// let result = numbers.map(num => num / 2);
+
+// console.log(result);
