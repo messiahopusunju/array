@@ -415,3 +415,13 @@
 // let result = numbers.map(num => num - 5);
 
 // console.log(result);
+
+// Question 9: True or False
+// Given [2, 4, 6, 8], check whether every number multiplied by 2 is divisible by 4.
+// Answer
+// let numbers = [2, 4, 6, 8];
+
+// let result = numbers.map(num => num * 2)
+//     .every(num => num % 4 === 0);
+
+// console.log(result);
