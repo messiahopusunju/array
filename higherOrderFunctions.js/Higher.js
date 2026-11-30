@@ -355,3 +355,15 @@
 // let result = numbers.map(num => num * 5);
 
 // console.log(result);
+
+// Question 3: True or False
+// Given [2, 4, 6, 8], add 5 to each number using map(). Check whether every resulting number is greater than 5.
+
+// Answer:
+
+// let numbers = [2, 4, 6, 8];
+
+// let result = numbers.map(num => num + 5)
+//     .every(num => num > 5);
+
+// console.log(result);
