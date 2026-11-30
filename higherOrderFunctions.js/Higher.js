@@ -207,3 +207,20 @@
 // numbers.forEach(num => {
 //     console.log(num * 3);
 // });
+
+// Question 2: True or False
+// Given [2, 4, 6, 8, 10], check whether every number is even.
+
+// Answer:
+
+// let numbers = [2, 4, 6, 8, 10];
+
+// let result = true;
+
+// numbers.forEach(num => {
+//     if (num % 2 !== 0) {
+//         result = false;
+//     }
+// });
+
+// console.log(result);
