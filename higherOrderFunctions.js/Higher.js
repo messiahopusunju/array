@@ -425,3 +425,12 @@
 //     .every(num => num % 4 === 0);
 
 // console.log(result);
+
+// Question 10: Numerical
+// Given [10, 15, 20, 25, 30], add 100 to every number.
+// Answer
+// let numbers = [10, 15, 20, 25, 30];
+
+// let result = numbers.map(num => num + 100);
+
+// console.log(result);
