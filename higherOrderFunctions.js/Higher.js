@@ -262,3 +262,12 @@
 // names.forEach(name => {
 //     console.log(name.toUpperCase());
 // });
+
+// Question 6: Numerical
+// Given [3, 6, 9, 12, 15], print the square of each number.
+// Answer:
+// let numbers = [3, 6, 9, 12, 15];
+
+// numbers.forEach(num => {
+//     console.log(num ** 2);
+// });
