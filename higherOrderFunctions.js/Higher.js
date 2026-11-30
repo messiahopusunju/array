@@ -387,3 +387,13 @@
 // let result = numbers.map(num => num / 2);
 
 // console.log(result);
+
+// Question 6: True or False
+// Given [3, 5, 7, 9], check whether every squared number is greater than 20.
+// Answer
+// let numbers = [3, 5, 7, 9];
+
+// let result = numbers.map(num => num ** 2)
+//     .every(num => num > 20);
+
+// console.log(result);
