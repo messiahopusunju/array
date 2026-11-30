@@ -359,11 +359,20 @@
 // Question 3: True or False
 // Given [2, 4, 6, 8], add 5 to each number using map(). Check whether every resulting number is greater than 5.
 
-// Answer:
+// Answer
 
 // let numbers = [2, 4, 6, 8];
 
 // let result = numbers.map(num => num + 5)
 //     .every(num => num > 5);
+
+// console.log(result);
+
+// Question 4: Numerical
+// Given [1000, 2000, 3000, 4000], increase every price by 15%.
+// Answer
+// let prices = [1000, 2000, 3000, 4000];
+
+// let result = prices.map(price => price * 1.15);
 
 // console.log(result);
