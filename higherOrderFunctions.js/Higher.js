@@ -299,3 +299,20 @@
 // numbers.forEach(num => {
 //     console.log(num + 5);
 // });
+
+// Question 9: True or False
+// Given [11, 13, 15, 17, 19], check whether every number is odd.
+
+// Answer:
+
+// let numbers = [11, 13, 15, 17, 19];
+
+// let result = true;
+
+// numbers.forEach(num => {
+//     if (num % 2 === 0) {
+//         result = false;
+//     }
+// });
+
+// console.log(result);
