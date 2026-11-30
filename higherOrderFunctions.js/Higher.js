@@ -194,3 +194,16 @@
 // let result = numbers.flatMap(num => [num * 2, num * 3]);
 
 // console.log(result);
+
+                                    // MORE QUESTIONS
+// 1. forEach() — 10 QUESTIONS AND ANSWERS
+// Question 1: Numerical
+// Given [5, 10, 15, 20, 25], print each number multiplied by 3.
+
+// Answer:
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// numbers.forEach(num => {
+//     console.log(num * 3);
+// });
