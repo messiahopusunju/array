@@ -344,3 +344,14 @@
 // let result = numbers.map(num => num ** 2);
 
 // console.log(result);
+
+// Question 2: Numerical
+// Given [5, 10, 15, 20, 25], multiply every number by 5.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let result = numbers.map(num => num * 5);
+
+// console.log(result);
