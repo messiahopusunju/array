@@ -271,3 +271,20 @@
 // numbers.forEach(num => {
 //     console.log(num ** 2);
 // });
+
+// Question 7: True or False
+// Given [12, 18, 24, 30], check whether all numbers are divisible by 6.
+
+// Answer:
+
+// let numbers = [12, 18, 24, 30];
+
+// let result = true;
+
+// numbers.forEach(num => {
+//     if (num % 6 !== 0) {
+//         result = false;
+//     }
+// });
+
+// console.log(result);
