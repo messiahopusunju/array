@@ -397,3 +397,12 @@
 //     .every(num => num > 20);
 
 // console.log(result);
+
+// Question 7: Numerical
+// Given [1, 2, 3, 4, 5], return the cube of every number.
+// Answer
+// let numbers = [1, 2, 3, 4, 5];
+
+// let result = numbers.map(num => num ** 3);
+
+// console.log(result);
