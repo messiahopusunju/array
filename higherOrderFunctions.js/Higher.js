@@ -406,3 +406,12 @@
 // let result = numbers.map(num => num ** 3);
 
 // console.log(result);
+
+// Question 8: Numerical
+// Given [15, 25, 35, 45], subtract 5 from every number.
+// Answer
+// let numbers = [15, 25, 35, 45];
+
+// let result = numbers.map(num => num - 5);
+
+// console.log(result);
