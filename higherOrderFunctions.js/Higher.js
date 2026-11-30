@@ -234,3 +234,20 @@
 // let numbers = [100, 200, 300, 400];
 
 // numbers.forEach(num => console.log(num / 10));
+
+// Question 4: True or False
+// Given [10, 15, 20, 25, 30], check whether at least one number is greater than 25.
+
+// Answer:
+
+// let numbers = [10, 15, 20, 25, 30];
+
+// let result = false;
+
+// numbers.forEach(num => {
+//     if (num > 25) {
+//         result = true;
+//     }
+// });
+
+// console.log(result);
