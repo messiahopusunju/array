@@ -316,3 +316,18 @@
 // });
 
 // console.log(result);
+
+// Question 10: Numerical
+// Given [5, 10, 15, 20, 25], calculate the total sum using forEach().
+
+// Answer:
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let total = 0;
+
+// numbers.forEach(num => {
+//     total += num;
+// });
+
+// console.log(total);
