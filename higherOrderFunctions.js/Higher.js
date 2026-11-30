@@ -251,3 +251,14 @@
 // });
 
 // console.log(result);
+
+// Question 5: Numerical
+// Given ["John", "Mary", "Peter", "James"], print each name in uppercase.
+
+// Answer:
+
+// let names = ["John", "Mary", "Peter", "James"];
+
+// names.forEach(name => {
+//     console.log(name.toUpperCase());
+// });
