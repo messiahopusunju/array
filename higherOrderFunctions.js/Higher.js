@@ -288,3 +288,14 @@
 // });
 
 // console.log(result);
+
+// Question 8: Numerical
+// Given [20, 40, 60, 80], add 5 to every number and print the result.
+
+// Answer:
+
+// let numbers = [20, 40, 60, 80];
+
+// numbers.forEach(num => {
+//     console.log(num + 5);
+// });
