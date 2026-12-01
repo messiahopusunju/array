@@ -531,3 +531,16 @@
 // let result = numbers.filter(num => num > 60).length === 0;
 
 // console.log(result);
+
+// Question 9: Numerical
+// Given [7, 14, 21, 28, 35, 42], return numbers divisible by 7 and greater than 20.
+
+// Answer
+
+// let numbers = [7, 14, 21, 28, 35, 42];
+
+// let result = numbers.filter(num =>
+//     num % 7 === 0 && num > 20
+// );
+
+// console.log(result);
