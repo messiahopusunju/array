@@ -434,3 +434,14 @@
 // let result = numbers.map(num => num + 100);
 
 // console.log(result);
+
+
+// 3. filter() — 10 QUESTIONS AND ANSWERS
+// Question 1: Numerical
+// Given [5, 10, 15, 20, 25, 30, 35], return numbers greater than 20.
+// Answer:
+// let numbers = [5, 10, 15, 20, 25, 30, 35];
+
+// let result = numbers.filter(num => num > 20);
+
+// console.log(result);
