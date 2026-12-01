@@ -472,3 +472,14 @@
 // let result = numbers.filter(num => num % 2 === 0);
 
 // console.log(result);
+
+// Question 4: Numerical
+// Given [100, 250, 300, 450, 500, 650], return numbers greater than or equal to 300.
+
+// Answer
+
+// let numbers = [100, 250, 300, 450, 500, 650];
+
+// let result = numbers.filter(num => num >= 300);
+
+// console.log(result);
