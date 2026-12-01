@@ -568,3 +568,15 @@
 // let result = numbers.reduce((acc, num) => acc + num, 0);
 
 // console.log(result);
+
+
+// Question 2: Numerical
+// Given [2, 3, 4, 5], calculate the product of all numbers.
+
+// Answer
+
+// let numbers = [2, 3, 4, 5];
+
+// let result = numbers.reduce((acc, num) => acc * num, 1);
+
+// console.log(result);
