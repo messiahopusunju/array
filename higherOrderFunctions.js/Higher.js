@@ -629,3 +629,15 @@
 
 // console.log(result);
 
+// Question 7: Numerical
+// Given [10, 20, 30, 40, 50], calculate the sum of only the even numbers using reduce().
+
+// Answer
+
+// let numbers = [10, 20, 30, 40, 50];
+
+// let result = numbers.reduce((acc, num) => {
+//     return num % 2 === 0 ? acc + num : acc;
+// }, 0);
+
+// console.log(result);
