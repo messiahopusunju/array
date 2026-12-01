@@ -641,3 +641,14 @@
 // }, 0);
 
 // console.log(result);
+
+// Question 8: Numerical
+// Given [3, 6, 9, 12, 15], calculate the sum of their squares.
+
+// Answer
+
+// let numbers = [3, 6, 9, 12, 15];
+
+// let result = numbers.reduce((acc, num) => acc + num ** 2, 0);
+
+// console.log(result);
