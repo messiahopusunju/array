@@ -604,3 +604,16 @@
 // let result = numbers.reduce((acc, num) => acc + num, 0) - 200;
 
 // console.log(result);
+
+// Question 5: Numerical
+// Given [5, 10, 15, 20, 25], calculate the average.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let total = numbers.reduce((acc, num) => acc + num, 0);
+
+// let average = total / numbers.length;
+
+// console.log(average);
