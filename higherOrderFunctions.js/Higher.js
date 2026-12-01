@@ -580,3 +580,15 @@
 // let result = numbers.reduce((acc, num) => acc * num, 1);
 
 // console.log(result);
+
+
+// Question 3: True or False
+// Given [10, 20, 30, 40], check whether the total sum is greater than 90.
+
+// Answer
+
+// let numbers = [10, 20, 30, 40];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0) > 90;
+
+// console.log(result);
