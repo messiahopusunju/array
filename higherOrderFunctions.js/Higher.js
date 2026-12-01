@@ -663,3 +663,14 @@
 // let result = numbers.reduce((acc, num) => acc + num, 0) === 75;
 
 // console.log(result);
+
+// Question 10: Numerical
+// Given [2, 4, 6, 8], calculate the total sum and multiply the result by 2.
+
+// Answer
+
+// let numbers = [2, 4, 6, 8];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0) * 2;
+
+// console.log(result);
