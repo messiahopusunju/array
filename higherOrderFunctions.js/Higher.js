@@ -445,3 +445,15 @@
 // let result = numbers.filter(num => num > 20);
 
 // console.log(result);
+
+
+// Question 2: True or False
+// Given [2, 4, 6, 8, 10], check whether the filtered array of even numbers contains at least one element.
+// Answer:
+// let numbers = [2, 4, 6, 8, 10];
+
+// let result = numbers
+//     .filter(num => num % 2 === 0)
+//     .length > 0;
+
+// console.log(result);
