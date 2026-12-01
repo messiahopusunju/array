@@ -652,3 +652,14 @@
 // let result = numbers.reduce((acc, num) => acc + num ** 2, 0);
 
 // console.log(result);
+
+// Question 9: True or False
+// Given [5, 10, 15, 20, 25], check whether their total sum is equal to 75.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0) === 75;
+
+// console.log(result);
