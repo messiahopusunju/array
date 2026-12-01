@@ -544,3 +544,27 @@
 // );
 
 // console.log(result);
+
+
+// Question 10: Numerical
+// Given [45, 12, 67, 23, 89, 10, 56], return numbers below 50.
+
+// Answer
+
+// let numbers = [45, 12, 67, 23, 89, 10, 56];
+
+// let result = numbers.filter(num => num < 50);
+
+// console.log(result);
+
+// 4. reduce() — 10 QUESTIONS AND ANSWERS
+// Question 1: Numerical
+// Given [10, 20, 30, 40, 50], calculate the total sum.
+
+// Answer
+
+// let numbers = [10, 20, 30, 40, 50];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0);
+
+// console.log(result);
