@@ -483,3 +483,16 @@
 // let result = numbers.filter(num => num >= 300);
 
 // console.log(result);
+
+// Question 5: True or False
+// Given [3, 6, 9, 12, 15], filter numbers greater than 10 and check whether every remaining number is divisible by 3.
+
+// Answer
+
+// let numbers = [3, 6, 9, 12, 15];
+
+// let result = numbers
+//     .filter(num => num > 10)
+//     .every(num => num % 3 === 0);
+
+// console.log(result);
