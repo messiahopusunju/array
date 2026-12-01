@@ -496,3 +496,16 @@
 //     .every(num => num % 3 === 0);
 
 // console.log(result);
+
+// Question 6: Numerical
+// Given [12, 15, 18, 21, 24, 27, 30], return numbers divisible by both 2 and 3.
+
+// Answer
+
+// let numbers = [12, 15, 18, 21, 24, 27, 30];
+
+// let result = numbers.filter(num =>
+//     num % 2 === 0 && num % 3 === 0
+// );
+
+// console.log(result);
