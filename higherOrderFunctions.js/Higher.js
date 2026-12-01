@@ -439,7 +439,9 @@
 // 3. filter() — 10 QUESTIONS AND ANSWERS
 // Question 1: Numerical
 // Given [5, 10, 15, 20, 25, 30, 35], return numbers greater than 20.
-// Answer:
+
+// Answer
+
 // let numbers = [5, 10, 15, 20, 25, 30, 35];
 
 // let result = numbers.filter(num => num > 20);
@@ -449,11 +451,24 @@
 
 // Question 2: True or False
 // Given [2, 4, 6, 8, 10], check whether the filtered array of even numbers contains at least one element.
-// Answer:
+
+// Answer
+
 // let numbers = [2, 4, 6, 8, 10];
 
 // let result = numbers
 //     .filter(num => num % 2 === 0)
 //     .length > 0;
+
+// console.log(result);
+
+// Question 3: Numerical
+// Given [11, 14, 17, 20, 23, 26, 29], return only even numbers.
+
+// Answer
+
+// let numbers = [11, 14, 17, 20, 23, 26, 29];
+
+// let result = numbers.filter(num => num % 2 === 0);
 
 // console.log(result);
