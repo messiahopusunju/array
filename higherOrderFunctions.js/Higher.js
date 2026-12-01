@@ -509,3 +509,14 @@
 // );
 
 // console.log(result);
+
+// Question 7: Numerical
+// Given [5, 10, 15, 20, 25, 30], remove all numbers below 15.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25, 30];
+
+// let result = numbers.filter(num => num >= 15);
+
+// console.log(result);
