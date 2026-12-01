@@ -592,3 +592,15 @@
 // let result = numbers.reduce((acc, num) => acc + num, 0) > 90;
 
 // console.log(result);
+
+
+// Question 4: Numerical
+// Given [100, 200, 300, 400], calculate the total sum and subtract 200.
+
+// Answer
+
+// let numbers = [100, 200, 300, 400];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0) - 200;
+
+// console.log(result);
