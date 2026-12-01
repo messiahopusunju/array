@@ -520,3 +520,14 @@
 // let result = numbers.filter(num => num >= 15);
 
 // console.log(result);
+
+// Question 8: True or False
+// Given [10, 20, 30, 40, 50], check whether the filtered array containing numbers greater than 60 is empty.
+
+// Answer
+
+// let numbers = [10, 20, 30, 40, 50];
+
+// let result = numbers.filter(num => num > 60).length === 0;
+
+// console.log(result);
