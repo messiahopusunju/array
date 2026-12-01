@@ -617,3 +617,15 @@
 // let average = total / numbers.length;
 
 // console.log(average);
+
+// Question 6: True or False
+// Given [2, 4, 6, 8, 10], check whether the sum is divisible by 5.
+
+// Answer
+
+// let numbers = [2, 4, 6, 8, 10];
+
+// let result = numbers.reduce((acc, num) => acc + num, 0) % 5 === 0;
+
+// console.log(result);
+
