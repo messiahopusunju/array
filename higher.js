@@ -854,3 +854,16 @@
 // let result = numbers.findIndex(num => num > 350);
 
 // console.log(result);
+
+// Question 7: Numerical
+// Given [7, 14, 21, 28, 35], find the index of the first number divisible by 7 and greater than 20.
+
+// Answer
+
+// let numbers = [7, 14, 21, 28, 35];
+
+// let result = numbers.findIndex(num =>
+//     num % 7 === 0 && num > 20
+// );
+
+// console.log(result);
