@@ -730,3 +730,14 @@
 // let result = numbers.find(num => num > 15) % 5 === 0;
 
 // console.log(result);
+
+// Question 6: Numerical
+// Given [100, 250, 350, 450, 550], find the first number greater than 300.
+
+// Answer
+
+// let numbers = [100, 250, 350, 450, 550];
+
+// let result = numbers.find(num => num > 300);
+
+// console.log(result);
