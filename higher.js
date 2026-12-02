@@ -674,3 +674,15 @@
 // let result = numbers.reduce((acc, num) => acc + num, 0) * 2;
 
 // console.log(result);
+
+// 5. find() — 10 QUESTIONS AND ANSWERS
+// Question 1: Numerical
+// Given [5, 10, 15, 20, 25, 30], find the first number greater than 15.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25, 30];
+
+// let result = numbers.find(num => num > 15);
+
+// console.log(result);
