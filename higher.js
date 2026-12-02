@@ -787,3 +787,15 @@
 // let result = numbers.find(num => num % 10 === 0);
 
 // console.log(result);
+
+// 6. findIndex() — 10 QUESTIONS AND ANSWERS
+// Question 1: Numerical
+// Given [10, 20, 30, 40, 50], find the index of the first number greater than 25.
+
+// Answer
+
+// let numbers = [10, 20, 30, 40, 50];
+
+// let result = numbers.findIndex(num => num > 25);
+
+// console.log(result);
