@@ -810,3 +810,14 @@
 // let result = numbers.findIndex(num => num % 2 === 0) === 2;
 
 // console.log(result);
+
+// Question 3: Numerical
+// Given [5, 10, 15, 20, 25], find the index of 20.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let result = numbers.findIndex(num => num === 20);
+
+// console.log(result);
