@@ -843,3 +843,14 @@
 // let result = numbers.findIndex(num => num > 5) === 2;
 
 // console.log(result);
+
+// Question 6: Numerical
+// Given [100, 200, 300, 400, 500], find the index of the first number greater than 350.
+
+// Answer
+
+// let numbers = [100, 200, 300, 400, 500];
+
+// let result = numbers.findIndex(num => num > 350);
+
+// console.log(result);
