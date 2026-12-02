@@ -708,3 +708,14 @@
 // let result = numbers.find(num => num % 5 === 0);
 
 // console.log(result);
+
+// Question 4: Numerical
+// Given [4, 9, 14, 19, 24, 29], find the first odd number.
+
+// Answer
+
+// let numbers = [4, 9, 14, 19, 24, 29];
+
+// let result = numbers.find(num => num % 2 !== 0);
+
+// console.log(result);
