@@ -776,3 +776,14 @@
 // let result = numbers.find(num => num > 10);
 
 // console.log(result);
+
+// Question 10: Numerical
+// Given [15, 25, 35, 45, 55], find the first number divisible by 10.
+
+// Answer
+
+// let numbers = [15, 25, 35, 45, 55];
+
+// let result = numbers.find(num => num % 10 === 0);
+
+// console.log(result);
