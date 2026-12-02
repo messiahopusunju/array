@@ -741,3 +741,16 @@
 // let result = numbers.find(num => num > 300);
 
 // console.log(result);
+
+// Question 7: Numerical
+// Given [7, 12, 17, 22, 27, 32], find the first number divisible by both 2 and 3.
+
+// Answer
+
+// let numbers = [7, 12, 17, 22, 27, 32];
+
+// let result = numbers.find(num =>
+//     num % 2 === 0 && num % 3 === 0
+// );
+
+// console.log(result);
