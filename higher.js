@@ -686,3 +686,14 @@
 // let result = numbers.find(num => num > 15);
 
 // console.log(result);
+
+// Question 2: True or False
+// Given [3, 7, 11, 15, 20], check whether the first even number found is greater than 10.
+
+// Answer
+
+// let numbers = [3, 7, 11, 15, 20];
+
+// let result = numbers.find(num => num % 2 === 0) > 10;
+
+// console.log(result);
