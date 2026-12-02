@@ -697,3 +697,14 @@
 // let result = numbers.find(num => num % 2 === 0) > 10;
 
 // console.log(result);
+
+// Question 3: Numerical
+// Given [12, 18, 25, 30, 35, 40], find the first number divisible by 5.
+
+// Answer
+
+// let numbers = [12, 18, 25, 30, 35, 40];
+
+// let result = numbers.find(num => num % 5 === 0);
+
+// console.log(result);
