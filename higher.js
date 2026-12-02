@@ -719,3 +719,14 @@
 // let result = numbers.find(num => num % 2 !== 0);
 
 // console.log(result);
+
+// Question 5: True or False
+// Given [5, 10, 15, 20, 25], check whether the first number greater than 15 is divisible by 5.
+
+// Answer
+
+// let numbers = [5, 10, 15, 20, 25];
+
+// let result = numbers.find(num => num > 15) % 5 === 0;
+
+// console.log(result);
