@@ -821,3 +821,14 @@
 // let result = numbers.findIndex(num => num === 20);
 
 // console.log(result);
+
+// Question 4: Numerical
+// Given [11, 13, 16, 19, 22, 25], find the index of the first even number.
+
+// Answer
+
+// let numbers = [11, 13, 16, 19, 22, 25];
+
+// let result = numbers.findIndex(num => num % 2 === 0);
+
+// console.log(result);
