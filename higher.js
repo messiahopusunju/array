@@ -754,3 +754,14 @@
 // );
 
 // console.log(result);
+
+// Question 8: True or False
+// Given [11, 13, 17, 19, 21], check whether find() returns a number greater than 20 when searching for an even number.
+
+// Answer
+
+// let numbers = [11, 13, 17, 19, 21];
+
+// let result = numbers.find(num => num % 2 === 0) > 20;
+
+// console.log(result);
