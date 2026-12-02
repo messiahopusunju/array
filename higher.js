@@ -765,3 +765,14 @@
 // let result = numbers.find(num => num % 2 === 0) > 20;
 
 // console.log(result);
+
+// Question 9: Numerical
+// Given [2, 5, 8, 11, 14, 17], find the first number greater than 10.
+
+// Answer
+
+// let numbers = [2, 5, 8, 11, 14, 17];
+
+// let result = numbers.find(num => num > 10);
+
+// console.log(result);
