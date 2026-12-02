@@ -889,3 +889,14 @@
 // let result = numbers.findIndex(num => num % 5 === 0);
 
 // console.log(result);
+
+// Question 10: Numerical
+// Given [4, 8, 12, 16, 20], find the index of the first number greater than 15.
+
+// Answer:
+
+// let numbers = [4, 8, 12, 16, 20];
+
+// let result = numbers.findIndex(num => num > 15);
+
+// console.log(result);
