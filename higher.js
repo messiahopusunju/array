@@ -867,3 +867,14 @@
 // );
 
 // console.log(result);
+
+// Question 8: True or False
+// Given [1, 3, 5, 7, 9], check whether findIndex() returns -1 when searching for an even number.
+
+// Answer
+
+// let numbers = [1, 3, 5, 7, 9];
+
+// let result = numbers.findIndex(num => num % 2 === 0) === -1;
+
+// console.log(result);
