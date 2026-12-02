@@ -832,3 +832,14 @@
 // let result = numbers.findIndex(num => num % 2 === 0);
 
 // console.log(result);
+
+// Question 5: True or False
+// Given [2, 4, 6, 8, 10], check whether the index of the first number greater than 5 is 2.
+
+// Answer
+
+// let numbers = [2, 4, 6, 8, 10];
+
+// let result = numbers.findIndex(num => num > 5) === 2;
+
+// console.log(result);
