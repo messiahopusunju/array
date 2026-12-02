@@ -878,3 +878,14 @@
 // let result = numbers.findIndex(num => num % 2 === 0) === -1;
 
 // console.log(result);
+
+// Question 9: Numerical
+// Given [12, 18, 24, 30, 36], find the index of the first number divisible by 5.
+
+// Answer
+
+// let numbers = [12, 18, 24, 30, 36];
+
+// let result = numbers.findIndex(num => num % 5 === 0);
+
+// console.log(result);
