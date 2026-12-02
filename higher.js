@@ -799,3 +799,14 @@
 // let result = numbers.findIndex(num => num > 25);
 
 // console.log(result);
+
+// Question 2: True or False
+// Given [3, 5, 8, 11, 14], check whether the index of the first even number is 2.
+
+// Answer
+
+// let numbers = [3, 5, 8, 11, 14];
+
+// let result = numbers.findIndex(num => num % 2 === 0) === 2;
+
+// console.log(result);
